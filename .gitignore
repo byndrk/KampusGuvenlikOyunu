@@ -1,0 +1,17 @@
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.db
+vardiya_gunlugu.txt
+vardiya_raporu.txt
+
+# Yerel derleme ve Mac Wine test klasorleri
+publish_win64/
+.wine_prefix/
+*.command
+
+# macOS
+.DS_Store
